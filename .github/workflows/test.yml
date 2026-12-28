@@ -1,0 +1,15 @@
+name: CI Pipeline Demo
+
+on:
+  push:
+    branches: [ "main" ]
+
+jobs:
+  run-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Lay code ve
+        uses: actions/checkout@v4
+
+      - name: Chay file test
+        run: node math.test.js
